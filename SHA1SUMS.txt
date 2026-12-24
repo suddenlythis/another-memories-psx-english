@@ -1,0 +1,13 @@
+Another Memories (PS1) - English translation v1.0 - SHA-1 checksums
+
+The release download
+b508c98747ca75aa39f79ac29bc66bfbc2741591  AnotherMemories-EN-v1.0.zip
+
+Files inside the zip
+c1b6c70a07e478355b0ab09224895ea945bde6df  AnotherMemories-EN-v1.0.xdelta
+
+Your original files
+4342526e9eee96324d655f256fcd24aebf09a9fa  Another Memories (Japan) (Track 1).bin
+
+After patching
+0f5af27cfec10725d8fb9e7154b4c713336718f4  Another Memories (English) (Track 1).bin
